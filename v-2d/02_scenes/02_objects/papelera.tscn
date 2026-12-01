@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://dky4autw5867b"]
+
+[ext_resource type="Texture2D" uid="uid://ba5xay3r328l7" path="res://01_assets/01_sprites/papelera.png" id="1_ycpyo"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s8j4f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ycpyo")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xtlws"]
+size = Vector2(66, 101)
+
+[node name="papelera" type="Area2D" groups=["papelera"]]
+
+[node name="image" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.19908081, 0.2)
+sprite_frames = SubResource("SpriteFrames_s8j4f")
+
+[node name="area" type="CollisionShape2D" parent="." groups=["papelera"]]
+position = Vector2(1, 0.5)
+shape = SubResource("RectangleShape2D_xtlws")

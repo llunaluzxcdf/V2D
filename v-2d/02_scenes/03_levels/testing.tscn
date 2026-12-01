@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://cqjhtp6k53j5l"]
+
+[ext_resource type="PackedScene" uid="uid://dky4autw5867b" path="res://02_scenes/02_objects/papelera.tscn" id="1_pissp"]
+[ext_resource type="Script" uid="uid://dmqnt1urrlwm0" path="res://02_scenes/03_levels/testing.gd" id="1_s64n1"]
+[ext_resource type="PackedScene" uid="uid://caefptj67fjr0" path="res://02_scenes/02_objects/01_cartas/carta_prueba_shuo.tscn" id="2_pissp"]
+[ext_resource type="PackedScene" uid="uid://1y07fyoirx6u" path="res://02_scenes/05_others/cinta.tscn" id="4_d53ra"]
+
+[node name="Testing" type="Node2D"]
+script = ExtResource("1_s64n1")
+
+[node name="papelera" parent="." instance=ExtResource("1_pissp")]
+position = Vector2(80, 546)
+
+[node name="Cinta" parent="." instance=ExtResource("4_d53ra")]
+position = Vector2(1156, 316)
+
+[node name="cartaPruebaShuo" parent="." instance=ExtResource("2_pissp")]
+position = Vector2(853, 324)
+
+[node name="Suspicion" type="Label" parent="."]
+offset_left = 102.0
+offset_top = 95.0
+offset_right = 142.0
+offset_bottom = 118.0
