@@ -1,11 +1,31 @@
-[gd_scene load_steps=2 format=3 uid="uid://b2lx2v4svai4u"]
+[gd_scene load_steps=4 format=3 uid="uid://b2lx2v4svai4u"]
 
-[ext_resource type="PackedScene" uid="uid://dokhel854ij58" path="res://02_scenes/02_objects/CartaPrueba.tscn" id="1_s6axy"]
+[ext_resource type="Texture2D" uid="uid://6sokytxkliet" path="res://01_assets/01_sprites/00_placeholder/image (2).png" id="1_bbq4n"]
+[ext_resource type="Script" uid="uid://coewe7mcv5y3d" path="res://02_scenes/05_others/escena_prueba.gd" id="1_pm74b"]
+[ext_resource type="Script" uid="uid://wf1nb6wkei7" path="res://02_scenes/05_others/camera_2d.gd" id="2_bbq4n"]
 
 [node name="Node2D" type="Node2D"]
+script = ExtResource("1_pm74b")
 
-[node name="CartaPrueba" parent="." instance=ExtResource("1_s6axy")]
-position = Vector2(-100, -64)
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(640.00006, 360)
+scale = Vector2(0.94814825, 0.9448818)
+texture = ExtResource("1_bbq4n")
 
-[node name="CartaPrueba2" parent="." instance=ExtResource("1_s6axy")]
-position = Vector2(338, -96)
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(1280, 0)
+
+[node name="CamFull" type="Camera2D" parent="."]
+position = Vector2(640, 361)
+
+[node name="CamMid" type="Camera2D" parent="."]
+position = Vector2(640, 361)
+zoom = Vector2(1.5, 1.5)
+
+[node name="CamSmall" type="Camera2D" parent="."]
+position = Vector2(640, 361)
+zoom = Vector2(2, 2)
+
+[node name="TransitionCamera" type="Camera2D" parent="."]
+position = Vector2(638, 358)
+script = ExtResource("2_bbq4n")
