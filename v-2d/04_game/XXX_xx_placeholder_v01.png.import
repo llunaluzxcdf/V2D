@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpn0o27rh6rj7"
-path="res://.godot/imported/SobrePrueba.png-794d0f39b3495b9fcfb890c78038163a.ctex"
+uid="uid://ds8odydhbbwb3"
+path="res://.godot/imported/XXX_xx_placeholder_v01.png-f38e0c3e57f3b3e8ee6cf01c19ec5307.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://01_assets/01_sprites/SobrePrueba.png"
-dest_files=["res://.godot/imported/SobrePrueba.png-794d0f39b3495b9fcfb890c78038163a.ctex"]
+source_file="res://04_game/XXX_xx_placeholder_v01.png"
+dest_files=["res://.godot/imported/XXX_xx_placeholder_v01.png-f38e0c3e57f3b3e8ee6cf01c19ec5307.ctex"]
 
 [params]
 
