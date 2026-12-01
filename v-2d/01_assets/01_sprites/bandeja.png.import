@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddatdhbi7ng21"
-path="res://.godot/imported/puzleRevolucionDia1.png-4f2827f91fc37a4ceda5e3304075cf36.ctex"
+uid="uid://br4n2fjhla33n"
+path="res://.godot/imported/bandeja.png-d50b249d5fb9d6da5620f39aac5a780b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://01_assets/01_sprites/puzleRevolucionDia1.png"
-dest_files=["res://.godot/imported/puzleRevolucionDia1.png-4f2827f91fc37a4ceda5e3304075cf36.ctex"]
+source_file="res://01_assets/01_sprites/bandeja.png"
+dest_files=["res://.godot/imported/bandeja.png-d50b249d5fb9d6da5620f39aac5a780b.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpn0o27rh6rj7"
-path="res://.godot/imported/SobrePrueba.png-794d0f39b3495b9fcfb890c78038163a.ctex"
+uid="uid://bjunk70t3mgy4"
+path="res://.godot/imported/puzleRevolucionDia3.png-21c74ab3d396ca0d4b74c71f88cd2138.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://01_assets/01_sprites/SobrePrueba.png"
-dest_files=["res://.godot/imported/SobrePrueba.png-794d0f39b3495b9fcfb890c78038163a.ctex"]
+source_file="res://01_assets/01_sprites/00_placeholder/puzleRevolucionDia3.png"
+dest_files=["res://.godot/imported/puzleRevolucionDia3.png-21c74ab3d396ca0d4b74c71f88cd2138.ctex"]
 
 [params]
 
