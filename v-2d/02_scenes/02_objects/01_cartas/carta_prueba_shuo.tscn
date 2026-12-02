@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://caefptj67fjr0"]
+
+[ext_resource type="Script" uid="uid://5i7oxcvdhc8d" path="res://02_scenes/02_objects/01_cartas/carta_prueba_shuo.gd" id="1_680b5"]
+[ext_resource type="Texture2D" uid="uid://cpn0o27rh6rj7" path="res://01_assets/01_sprites/SobrePrueba.png" id="2_0tbr7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_upllf"]
+size = Vector2(200, 129)
+
+[node name="cartaPruebaShuo" type="Area2D"]
+script = ExtResource("1_680b5")
+
+[node name="image" type="Sprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("2_0tbr7")
+
+[node name="area" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_upllf")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bht6le76pxqe0"]
+
+[ext_resource type="Script" uid="uid://s4ohkofvsghb" path="res://02_scenes/05_others/suspicion.gd" id="1_ldfpe"]
+
+[node name="Suspicion" type="Node"]
+script = ExtResource("1_ldfpe")

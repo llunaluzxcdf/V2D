@@ -29,18 +29,17 @@ size = Vector2(248, 206)
 [node name="CartaPrueba" type="Node2D"]
 script = ExtResource("1_37g00")
 
-[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(480.5, 327)
+[node name="image" type="AnimatedSprite2D" parent="."]
+position = Vector2(2.3841858e-07, 1.8189894e-12)
 scale = Vector2(0.365, 0.447)
 sprite_frames = SubResource("SpriteFrames_w3hub")
 animation = &"PruebaSobre"
 autoplay = "PruebaSobre"
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="pickUpArea" type="Area2D" parent="."]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
-position = Vector2(484, 327)
+[node name="area" type="CollisionShape2D" parent="pickUpArea"]
 shape = SubResource("RectangleShape2D_37g00")
 
-[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
-[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]
+[connection signal="mouse_entered" from="pickUpArea" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="pickUpArea" to="." method="_on_area_2d_mouse_exited"]
