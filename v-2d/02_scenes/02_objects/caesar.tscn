@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://cy2mr83ino287"]
+
+[ext_resource type="Script" uid="uid://chl5viuy5dn8b" path="res://02_scenes/02_objects/03_caesar/caesar.gd" id="1_2qf06"]
+[ext_resource type="Texture2D" uid="uid://c4kcojbnnxcj1" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_Ext_v01_001.png" id="1_e43p2"]
+[ext_resource type="Texture2D" uid="uid://dolpg5vsbvces" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_Int_v01_001.png" id="2_2qf06"]
+
+[node name="Caesar" type="Node2D"]
+script = ExtResource("1_2qf06")
+
+[node name="caesarExt" type="Sprite2D" parent="."]
+position = Vector2(477, 373)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_e43p2")
+
+[node name="caesarInt" type="Sprite2D" parent="."]
+position = Vector2(477, 373)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_2qf06")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 440.0
+offset_top = 341.0
+offset_right = 516.0
+offset_bottom = 404.0
+text = "PULSA
+AQUI"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
