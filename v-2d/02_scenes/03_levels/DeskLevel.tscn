@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://cfx4bjigfcaca"]
+
+[ext_resource type="Script" uid="uid://c5qb1gnmqwrai" path="res://02_scenes/03_levels/desk_level.gd" id="1_fpskk"]
+[ext_resource type="Texture2D" uid="uid://6sokytxkliet" path="res://01_assets/01_sprites/00_placeholder/image (2).png" id="1_pcta1"]
+[ext_resource type="Texture2D" uid="uid://bot2vtpuxgk83" path="res://01_assets/icon.svg" id="2_nw26x"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_fpskk")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(639.5, 361.00003)
+scale = Vector2(0.9533333, 0.9527559)
+texture = ExtResource("1_pcta1")
+
+[node name="ButtonUp" type="TextureButton" parent="."]
+offset_left = 576.0
+offset_top = 5.0
+offset_right = 634.0
+offset_bottom = 52.0
+texture_normal = ExtResource("2_nw26x")
+ignore_texture_size = true
+stretch_mode = 0
+
+[connection signal="pressed" from="ButtonUp" to="." method="_on_button_up_pressed"]

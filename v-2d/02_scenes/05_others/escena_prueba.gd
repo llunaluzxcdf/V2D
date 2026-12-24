@@ -13,12 +13,7 @@ func _ready() -> void:
 	_change_camera($CamFull)
 
 
-func _physics_process(delta: float) -> void:
-	
-	if slected_camera == $CamFull:
-		if $TransitionCamera.position.x <=640.0:
-			$TransitionCamera.position.x = 640.0
-	
+func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_released("RatonArriba"):
 		TransformSlected_camera = $TransitionCamera.get_transform()
 		if slected_camera == $CamFull:
@@ -37,6 +32,7 @@ func _physics_process(delta: float) -> void:
 			_change_camera($CamMid)
 		else:
 			_change_camera($CamFull)
+
 
 func _change_camera (desired_camera: Camera2D) -> void:
 	if TransitionTween:

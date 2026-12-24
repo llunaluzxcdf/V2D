@@ -15,6 +15,13 @@ run/main_scene="uid://dokhel854ij58"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://01_assets/icon.svg"
 
+[autoload]
+
+Suspicion="*res://02_scenes/05_others/suspicion.tscn"
+FadeOutTransitionScreen="*res://02_scenes/04_screens/01_transitions/FadeOutTransition_screen.tscn"
+BarridoArribaTransitionScreen="*res://02_scenes/04_screens/01_transitions/BarridoArribaTransition_screen.tscn"
+BarridoAbajoTransitionScreen="*res://02_scenes/04_screens/01_transitions/BarridoAbajoTransition_screen.tscn"
+
 [display]
 
 window/size/viewport_width=1280
@@ -22,10 +29,6 @@ window/size/viewport_height=720
 window/size/window_width_override=1280
 window/size/window_height_override=720
 window/stretch/mode="viewport"
-
-[autoload]
-
-Suspicion="*res://02_scenes/05_others/suspicion.tscn"
 
 [input]
 
