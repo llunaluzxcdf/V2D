@@ -1,0 +1,29 @@
+[gd_scene load_steps=4 format=3 uid="uid://1y07fyoirx6u"]
+
+[ext_resource type="Texture2D" uid="uid://br4n2fjhla33n" path="res://01_assets/01_sprites/bandeja.png" id="1_asq25"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ttdj3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_asq25")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s5ywo"]
+size = Vector2(20.487808, 20.231022)
+
+[node name="Cinta" type="Area2D" groups=["cinta"]]
+
+[node name="image" type="AnimatedSprite2D" parent="."]
+rotation = 1.5707964
+scale = Vector2(0.7, 0.7)
+sprite_frames = SubResource("SpriteFrames_ttdj3")
+
+[node name="area" type="CollisionShape2D" parent="." groups=["cinta"]]
+position = Vector2(3.0000038, -1.3999983)
+scale = Vector2(8.199999, 12.12)
+shape = SubResource("RectangleShape2D_s5ywo")
