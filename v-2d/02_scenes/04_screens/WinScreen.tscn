@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3 uid="uid://cj23iaqiyy788"]
+
+[ext_resource type="Script" uid="uid://cuqu8vu65da0a" path="res://02_scenes/04_screens/WinScreen.gd" id="1_2uwls"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_2uwls")
+
+[node name="Background" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(24.95, 16.09)
+offset_left = -12.475
+offset_top = -8.045
+offset_right = 1288.0
+offset_bottom = 739.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0, 0, 0, 1)
+
+[node name="WinText" type="Label" parent="."]
+offset_left = 439.0
+offset_top = 120.0
+offset_right = 531.0
+offset_bottom = 143.0
+scale = Vector2(4.1, 4.1)
+size_flags_horizontal = 3
+text = "GANASTE"
+
+[node name="SecondaryText" type="Label" parent="."]
+offset_left = 293.0
+offset_top = 237.0
+offset_right = 645.0
+offset_bottom = 260.0
+scale = Vector2(2.0008886, 2.303836)
+size_flags_horizontal = 3
+text = "Bien hecho, epico!"
+
+[node name="MainMenuButton" type="Button" parent="."]
+offset_left = 582.0
+offset_top = 412.0
+offset_right = 678.0
+offset_bottom = 443.0
+text = "Main menu"
+
+[connection signal="pressed" from="MainMenuButton" to="." method="_on_main_menu_button_pressed"]
