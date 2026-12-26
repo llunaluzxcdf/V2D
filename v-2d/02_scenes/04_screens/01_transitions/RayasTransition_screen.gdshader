@@ -1,5 +1,6 @@
 shader_type canvas_item;
 
+uniform vec3 _color : source_color;
 uniform float _Progress : hint_range(0, 1, 0.01) = 0.5;
 uniform float _Strips : hint_range(0, 100, 1) = 20.;
 uniform float _Blur : hint_range(0.0, 1.0, 0.01) = 1.;
@@ -24,5 +25,7 @@ void fragment(){
 	vec2 uv = rot * (UV - 0.5) * p + 0.5;
 	// Substract or multiply
 	COLOR.rgb *= strip_mask(uv, _Strips, _Progress);
-	COLOR.a = step(COLOR.r, 0);         // La transparencia funciona solo si el canal R es superior a 0
+	COLOR.a = step(COLOR.r, 0);   
+	      // La transparencia funciona solo si el canal R es superior a 0
+	COLOR.rgb = mix(COLOR.rgb, _color, step(COLOR.g, 0));
 }

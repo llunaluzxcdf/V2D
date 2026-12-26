@@ -1,24 +1,9 @@
 extends Camera2D
 
-var slected_camera = preload("res://02_scenes/05_others/escena_prueba.gd")
-var CamMid = false
-var CamSmall = false
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+var CamMidActive
+var CamSmallActive
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float):
-	if slected_camera == $"../CamFull":
-		print("full")
-		
-	if slected_camera == 	$"../CamMid":
-		print("mid")
-		
-	if slected_camera == $"../CamSmall":
-		print("small")
-
+func _process(_delta: float):
 	if Input.is_action_pressed("der"):
 		position.x = position.x - 2.5
 	if Input.is_action_pressed("izq"):
@@ -27,3 +12,36 @@ func _process(delta: float):
 		position.y = position.y - 2.5
 	if Input.is_action_pressed("abajo"):
 		position.y = position.y + 2.5
+		
+	if CamMidActive == true:
+		if position.x < 427.0:
+			position.x = 427.0
+		if position.x > 853.0:
+			position.x = 853.0
+		if position.y < 241.0:
+			position.y = 241.0
+		if position.y > 480.0:
+			position.y = 480.0
+			
+	if CamSmallActive == true:
+		if position.x < 320.0:
+			position.x = 320.0
+		if position.x > 960.0:
+			position.x = 960.0
+		if position.y < 180:
+			position.y = 180
+		if position.y > 540.0:
+			position.y = 540.0
+			
+
+func _on_node_2d_cam_full() -> void:
+	pass
+
+
+func _on_node_2d_cam_mid() -> void:
+	CamSmallActive = false
+	CamMidActive = true
+
+func _on_node_2d_cam_small() -> void:
+	CamMidActive = false
+	CamSmallActive = true
