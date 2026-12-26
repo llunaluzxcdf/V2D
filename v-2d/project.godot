@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="V2D"
-run/main_scene="uid://dokhel854ij58"
+run/main_scene="uid://x23p2a8nkgh8"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://01_assets/icon.svg"
 
@@ -19,8 +19,7 @@ config/icon="res://01_assets/icon.svg"
 
 Suspicion="*res://02_scenes/05_others/suspicion.tscn"
 FadeOutTransitionScreen="*res://02_scenes/04_screens/01_transitions/FadeOutTransition_screen.tscn"
-BarridoArribaTransitionScreen="*res://02_scenes/04_screens/01_transitions/BarridoArribaTransition_screen.tscn"
-BarridoAbajoTransitionScreen="*res://02_scenes/04_screens/01_transitions/BarridoAbajoTransition_screen.tscn"
+StripesTransitionScreen="*res://02_scenes/04_screens/01_transitions/RayasTransition_screen.tscn"
 
 [display]
 

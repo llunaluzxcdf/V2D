@@ -1,0 +1,219 @@
+[gd_scene load_steps=10 format=3 uid="uid://dcryf3i6fux7r"]
+
+[ext_resource type="Shader" uid="uid://cnlnr0ngp2eru" path="res://02_scenes/04_screens/01_transitions/RayasTransition_screen.gdshader" id="2_hfi8e"]
+
+[sub_resource type="GDScript" id="GDScript_wkk6c"]
+script/source = "extends CanvasLayer
+
+func change_scene_desk(target: String)-> void:
+	$ColorRect.set_visible(true)
+	$AnimationPlayer.play(\"DeskTransition_in\")
+	await($AnimationPlayer.animation_finished)
+	get_tree().change_scene_to_file(target)
+	$AnimationPlayer.play(\"DeskTransition_out\")
+	await($AnimationPlayer.animation_finished)
+	$ColorRect.set_visible(false)
+	
+func change_scene_window(target: String)-> void:
+	$ColorRect.set_visible(true)
+	$AnimationPlayer.play(\"WindowTransition_in\")
+	await($AnimationPlayer.animation_finished)
+	get_tree().change_scene_to_file(target)
+	$AnimationPlayer.play(\"WindowTransition_out\")
+	await($AnimationPlayer.animation_finished)
+	$ColorRect.set_visible(false)
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pvvf8"]
+shader = ExtResource("2_hfi8e")
+shader_parameter/_Progress = 0.3999999910592
+shader_parameter/_Strips = 20.0
+shader_parameter/_Blur = 0.0
+shader_parameter/_Angle = 90.0
+
+[sub_resource type="Animation" id="Animation_h6p75"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_pvvf8")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:material:shader_parameter/_Progress")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.3999999910592]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:material:shader_parameter/_Angle")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [90.0]
+}
+
+[sub_resource type="Animation" id="Animation_mkkrr"]
+resource_name = "DeskTransition_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/_Progress")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:material:shader_parameter/_Angle")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [90.0]
+}
+
+[sub_resource type="Animation" id="Animation_tiqbs"]
+resource_name = "DeskTransition_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_pvvf8")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:material:shader_parameter/_Progress")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.999999977648]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:material:shader_parameter/_Angle")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-90.0]
+}
+
+[sub_resource type="Animation" id="Animation_wkk6c"]
+resource_name = "WindowTransition_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/_Progress")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:material:shader_parameter/_Angle")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-90.0]
+}
+
+[sub_resource type="Animation" id="Animation_hfi8e"]
+resource_name = "WindowTransition_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/_Progress")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:material:shader_parameter/_Angle")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [90.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gg555"]
+_data = {
+&"DeskTransition_in": SubResource("Animation_mkkrr"),
+&"DeskTransition_out": SubResource("Animation_tiqbs"),
+&"RESET": SubResource("Animation_h6p75"),
+&"WindowTransition_in": SubResource("Animation_wkk6c"),
+&"WindowTransition_out": SubResource("Animation_hfi8e")
+}
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = SubResource("GDScript_wkk6c")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_gg555")
+}
+
+[node name="ColorRect" type="ColorRect" parent="."]
+visible = false
+z_index = 5
+material = SubResource("ShaderMaterial_pvvf8")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 0.0012207031
+grow_horizontal = 2
+grow_vertical = 2

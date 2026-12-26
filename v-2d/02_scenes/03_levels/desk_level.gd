@@ -12,4 +12,4 @@ func _process(delta: float) -> void:
 
 
 func _on_button_up_pressed() -> void:
-	BarridoAbajoTransitionScreen.change_scene("res://02_scenes/03_levels/WindowLevel.tscn")
+	StripesTransitionScreen.change_scene_desk("res://02_scenes/03_levels/WindowLevel.tscn")
