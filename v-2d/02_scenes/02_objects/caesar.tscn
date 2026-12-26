@@ -1,0 +1,61 @@
+[gd_scene load_steps=11 format=3 uid="uid://cy2mr83ino287"]
+
+[ext_resource type="Script" uid="uid://chl5viuy5dn8b" path="res://02_scenes/02_objects/03_caesar/caesar.gd" id="1_2qf06"]
+[ext_resource type="Texture2D" uid="uid://biy7qtvtsd22d" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_Ext_v02_001.png" id="2_2qf06"]
+[ext_resource type="Texture2D" uid="uid://ctfajeiftxsqn" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_Int_v02_001.png" id="3_3426h"]
+[ext_resource type="Texture2D" uid="uid://dvvtqdi3qf836" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_button_v01_001.png" id="4_3426h"]
+[ext_resource type="Texture2D" uid="uid://clhfy3woilgv5" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_buttonRight_v01_001.png" id="5_nfkhh"]
+[ext_resource type="Texture2D" uid="uid://cr4q4xca2n2tf" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_buttonLeft_v01_001.png" id="6_10h5l"]
+[ext_resource type="Texture2D" uid="uid://cs4lw0kbsw68s" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_buttonRight_hovered_v01_001.png" id="7_uc8wy"]
+[ext_resource type="Texture2D" uid="uid://b0xbyb5bsxc6i" path="res://01_assets/01_sprites/00_placeholder/caesarWheel_buttonLeft_hovered_v01_001.png" id="8_27vs7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uc8wy"]
+radius = 254.07086
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_27vs7"]
+radius = 270.1185
+
+[node name="Caesar" type="Area2D"]
+script = ExtResource("1_2qf06")
+
+[node name="caesarExt" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_2qf06")
+
+[node name="caesarInt" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_3426h")
+
+[node name="CaesarWheelButtonV01001" type="Sprite2D" parent="."]
+position = Vector2(-1, 0)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_3426h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(3, 2)
+shape = SubResource("CircleShape2D_uc8wy")
+
+[node name="CaesarWheelArrowV01001" type="Area2D" parent="."]
+scale = Vector2(0.5, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CaesarWheelArrowV01001"]
+shape = SubResource("CircleShape2D_27vs7")
+
+[node name="Button" type="TextureButton" parent="."]
+offset_left = 16.0
+offset_top = -20.0
+offset_right = 39.0
+offset_bottom = 17.0
+texture_normal = ExtResource("5_nfkhh")
+texture_hover = ExtResource("7_uc8wy")
+
+[node name="Button2" type="TextureButton" parent="."]
+offset_left = -41.0
+offset_top = -20.0
+offset_right = -18.0
+offset_bottom = 17.0
+texture_normal = ExtResource("6_10h5l")
+texture_hover = ExtResource("8_27vs7")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
