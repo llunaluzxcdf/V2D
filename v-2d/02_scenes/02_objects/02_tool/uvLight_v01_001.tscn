@@ -1,0 +1,49 @@
+[gd_scene load_steps=8 format=3 uid="uid://bkb6dy5t30qj3"]
+
+[ext_resource type="Script" uid="uid://dpddvvidwftuf" path="res://02_scenes/02_objects/02_tool/uv_light_v_01_001.gd" id="1_cgf6d"]
+[ext_resource type="Texture2D" uid="uid://x77y8dk1l1hl" path="res://01_assets/01_sprites/00_placeholder/uvLinterna_placeholder_01.png" id="1_dasuv"]
+[ext_resource type="Texture2D" uid="uid://mymmr1rw7hl3" path="res://01_assets/01_sprites/00_placeholder/uvLinternaLIGHT_placeholder_01.png" id="3_p8cuh"]
+[ext_resource type="Script" uid="uid://mxwlpawo4qcy" path="res://02_scenes/02_objects/02_tool/u_vlight_area.gd" id="4_hy651"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cgf6d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dasuv")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p8cuh"]
+size = Vector2(23.850416, 27.728533)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p8cuh"]
+radius = 430.6477
+
+[node name="uvLight" type="Area2D"]
+script = ExtResource("1_cgf6d")
+
+[node name="uvLight" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.255, 0.255)
+sprite_frames = SubResource("SpriteFrames_cgf6d")
+
+[node name="areaFlashLight" type="CollisionShape2D" parent="."]
+position = Vector2(13.9000025, -27.900003)
+scale = Vector2(7.22, 7.22)
+shape = SubResource("RectangleShape2D_p8cuh")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+position = Vector2(-115, 110.999985)
+scale = Vector2(0.26954177, 0.25413775)
+color = Color(0.4360855, 0.19448817, 0.99331796, 1)
+energy = 28.31
+texture = ExtResource("3_p8cuh")
+
+[node name="UVlightArea" type="Area2D" parent="PointLight2D"]
+script = ExtResource("4_hy651")
+
+[node name="UVlightCollision" type="CollisionShape2D" parent="PointLight2D/UVlightArea"]
+position = Vector2(-222.6, 184.93912)
+shape = SubResource("CircleShape2D_p8cuh")

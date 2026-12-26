@@ -1,9 +1,11 @@
-[gd_scene load_steps=5 format=3 uid="uid://b2lx2v4svai4u"]
+[gd_scene load_steps=7 format=3 uid="uid://b2lx2v4svai4u"]
 
 [ext_resource type="Texture2D" uid="uid://6sokytxkliet" path="res://01_assets/01_sprites/00_placeholder/image (2).png" id="1_bbq4n"]
 [ext_resource type="Script" uid="uid://coewe7mcv5y3d" path="res://02_scenes/05_others/escena_prueba.gd" id="1_pm74b"]
 [ext_resource type="Script" uid="uid://wf1nb6wkei7" path="res://02_scenes/05_others/camera_2d.gd" id="2_bbq4n"]
 [ext_resource type="PackedScene" uid="uid://dokhel854ij58" path="res://02_scenes/02_objects/01_cartas/CartaPrueba.tscn" id="4_vro3i"]
+[ext_resource type="PackedScene" uid="uid://bwfil40trvntv" path="res://02_scenes/02_objects/01_cartas/mailUv.tscn" id="5_682i4"]
+[ext_resource type="PackedScene" uid="uid://bkb6dy5t30qj3" path="res://02_scenes/02_objects/02_tool/uvLight_v01_001.tscn" id="6_j2e2r"]
 
 [node name="Node2D" type="Node2D"]
 script = ExtResource("1_pm74b")
@@ -34,3 +36,9 @@ script = ExtResource("2_bbq4n")
 
 [node name="CartaPrueba" parent="." instance=ExtResource("4_vro3i")]
 position = Vector2(241, 82)
+
+[node name="Node2D" parent="." instance=ExtResource("5_682i4")]
+position = Vector2(547, 379)
+
+[node name="uvLight" parent="." instance=ExtResource("6_j2e2r")]
+position = Vector2(946, 227)

@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://bwfil40trvntv"]
+
+[ext_resource type="Texture2D" uid="uid://c2gawg57kulym" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_01.png" id="1_fsrss"]
+[ext_resource type="Texture2D" uid="uid://d14sf5i553yx7" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_02.png" id="2_666xd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_go2kq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fsrss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_666xd")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fsrss"]
+
+[node name="Node2D" type="Area2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.195, 0.195)
+sprite_frames = SubResource("SpriteFrames_go2kq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(9.815, 9.815)
+shape = SubResource("RectangleShape2D_fsrss")
