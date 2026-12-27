@@ -1,7 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://bwfil40trvntv"]
+[gd_scene load_steps=11 format=3 uid="uid://bwfil40trvntv"]
 
 [ext_resource type="Texture2D" uid="uid://c2gawg57kulym" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_01.png" id="1_fsrss"]
 [ext_resource type="Texture2D" uid="uid://d14sf5i553yx7" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_02.png" id="2_666xd"]
+[ext_resource type="Shader" uid="uid://c1uohwprxa1tc" path="res://01_assets/04_shaders/2d_uv.gdshader" id="3_666xd"]
+[ext_resource type="Texture2D" uid="uid://6sokytxkliet" path="res://01_assets/01_sprites/00_placeholder/image (2).png" id="4_go2kq"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_go2kq"]
 animations = [{
@@ -17,13 +19,53 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_666xd"]
+render_priority = 0
+shader = ExtResource("3_666xd")
+shader_parameter/tex = ExtResource("4_go2kq")
+shader_parameter/color = Color(0, 1, 0, 1)
+shader_parameter/energy = 1.0000000475
+shader_parameter/opacity = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_go2kq"]
+render_priority = 0
+shader = ExtResource("3_666xd")
+shader_parameter/color = Color(0, 1, 1, 1)
+shader_parameter/energy = 1.0
+shader_parameter/opacity = 0.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_550nf"]
+material = SubResource("ShaderMaterial_go2kq")
+size = Vector3(195.985, 195.985, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fsrss"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_666xd")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fsrss"]
 
-[node name="Node2D" type="Area2D"]
+[node name="Node2D" type="Area2D" groups=["UV"]]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="mailNormal" type="AnimatedSprite2D" parent="."]
 scale = Vector2(0.195, 0.195)
 sprite_frames = SubResource("SpriteFrames_go2kq")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_666xd")
+mesh = SubResource("BoxMesh_550nf")
+texture = ExtResource("2_666xd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MeshInstance2D"]
+visible = false
+scale = Vector2(0.195, 0.195)
+sprite_frames = SubResource("SpriteFrames_fsrss")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 scale = Vector2(9.815, 9.815)

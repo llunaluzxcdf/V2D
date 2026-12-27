@@ -1,5 +1,5 @@
 extends Area2D
-
+#CODIGO PARA PARA MOVER LA LINTERNA
 
 var arrastrando: bool = false
 var offset_raton: Vector2 = Vector2.ZERO
@@ -29,4 +29,21 @@ func _process(_delta: float) -> void:
 func comprobar_area() -> void:
 	# Obtiene todas las áreas que están tocando este objeto en este preciso instante
 	var areas_superpuestas = get_overlapping_areas()
+	
+
+#CODIGO PARA DESCUBRIR EL MENSAJE
+
+func _on_u_vlight_area_area_entered(area):
+	if area.is_in_group("UV"):
+		print ("te veo")
+		print ("hidden material")
+		#hidden.material.set_shader_parameter("energy", 100)
+	else:
+		print ("Huh?")
+		
+func _on_energy_value_changed(value: float) -> void:
+	# Sets the shader material energy, not the light energy
+	for hidden in [$"../Meshintance2D"]:
+		hidden.material_override.set_shader_parameter("energy", value)
+
 	

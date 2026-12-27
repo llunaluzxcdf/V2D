@@ -1,0 +1,64 @@
+[gd_scene load_steps=10 format=3 uid="uid://bqogvepwbhhdf"]
+
+[ext_resource type="Texture2D" uid="uid://c2gawg57kulym" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_01.png" id="1_beku4"]
+[ext_resource type="Texture2D" uid="uid://d14sf5i553yx7" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_02.png" id="2_5o43u"]
+[ext_resource type="Shader" uid="uid://c1uohwprxa1tc" path="res://01_assets/04_shaders/2d_uv.gdshader" id="3_rg2bw"]
+[ext_resource type="Texture2D" uid="uid://6sokytxkliet" path="res://01_assets/01_sprites/00_placeholder/image (2).png" id="4_d5lw5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_go2kq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_beku4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5o43u")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_666xd"]
+render_priority = 0
+shader = ExtResource("3_rg2bw")
+shader_parameter/tex = ExtResource("4_d5lw5")
+shader_parameter/color = Color(0, 1, 0, 1)
+shader_parameter/energy = 1.0000000475
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_go2kq"]
+render_priority = 0
+shader = ExtResource("3_rg2bw")
+shader_parameter/color = Color(0, 1, 1, 1)
+shader_parameter/energy = 1.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_550nf"]
+material = SubResource("ShaderMaterial_go2kq")
+size = Vector3(195.985, 195.985, 1)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fsrss"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_5o43u")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Meshintance2D" type="MeshInstance2D" groups=["UV"]]
+
+[node name="mailNormal" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.195, 0.195)
+sprite_frames = SubResource("SpriteFrames_go2kq")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+material = SubResource("ShaderMaterial_666xd")
+mesh = SubResource("BoxMesh_550nf")
+texture = ExtResource("2_5o43u")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="MeshInstance2D"]
+visible = false
+scale = Vector2(0.195, 0.195)
+sprite_frames = SubResource("SpriteFrames_fsrss")
