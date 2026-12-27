@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbnu0tq4j8flr"
-path="res://.godot/imported/XXX_xx_placeholder_v01.png-7b279790ccdf4a37e146ddedca8af14c.ctex"
+uid="uid://b2lgklyfjsfqx"
+path="res://.godot/imported/SalirNormal.png-d8f16f2ad75a1a71a5eb61b3ef59aed5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://02_scenes/04_screens/XXX_xx_placeholder_v01.png"
-dest_files=["res://.godot/imported/XXX_xx_placeholder_v01.png-7b279790ccdf4a37e146ddedca8af14c.ctex"]
+source_file="res://01_assets/01_sprites/00_placeholder/SalirNormal.png"
+dest_files=["res://.godot/imported/SalirNormal.png-d8f16f2ad75a1a71a5eb61b3ef59aed5.ctex"]
 
 [params]
 

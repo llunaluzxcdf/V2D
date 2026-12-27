@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bas6rqkeiscqf"
-path="res://.godot/imported/XXX_xx_placeholder_v01.png-19cbd926d6bf77b774dda11893f35425.ctex"
+uid="uid://ci0wajur0quhf"
+path="res://.godot/imported/SalirPressed.png-1f16425ae6384531a9b8f4fe116af668.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://02_scenes/03_levels/XXX_xx_placeholder_v01.png"
-dest_files=["res://.godot/imported/XXX_xx_placeholder_v01.png-19cbd926d6bf77b774dda11893f35425.ctex"]
+source_file="res://01_assets/01_sprites/00_placeholder/SalirPressed.png"
+dest_files=["res://.godot/imported/SalirPressed.png-1f16425ae6384531a9b8f4fe116af668.ctex"]
 
 [params]
 
