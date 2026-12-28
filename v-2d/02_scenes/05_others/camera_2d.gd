@@ -5,33 +5,33 @@ var CamSmallActive
 
 func _process(_delta: float):
 	if Input.is_action_pressed("der"):
-		position.x = position.x - 2.5
+		position.x = position.x - 3
 	if Input.is_action_pressed("izq"):
-		position.x = position.x + 2.5
+		position.x = position.x + 3
 	if Input.is_action_pressed("arriba"):
-		position.y = position.y - 2.5
+		position.y = position.y - 3
 	if Input.is_action_pressed("abajo"):
-		position.y = position.y + 2.5
+		position.y = position.y + 3
 		
 	if CamMidActive == true:
-		if position.x < 427.0:
-			position.x = 427.0
-		if position.x > 853.0:
-			position.x = 853.0
-		if position.y < 241.0:
-			position.y = 241.0
-		if position.y > 480.0:
-			position.y = 480.0
+		if position.x < 640:
+			position.x = 640
+		if position.x > 1280:
+			position.x = 1280
+		if position.y < 360:
+			position.y = 360
+		if position.y > 720:
+			position.y = 720
 			
 	if CamSmallActive == true:
-		if position.x < 320.0:
-			position.x = 320.0
-		if position.x > 960.0:
-			position.x = 960.0
-		if position.y < 180:
-			position.y = 180
-		if position.y > 540.0:
-			position.y = 540.0
+		if position.x < 480:
+			position.x = 480
+		if position.x > 1440:
+			position.x = 1440
+		if position.y < 270:
+			position.y = 270
+		if position.y > 810:
+			position.y = 810
 			
 
 func _on_node_2d_cam_full() -> void:
