@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://bkb6dy5t30qj3"]
+[gd_scene load_steps=6 format=3 uid="uid://bkb6dy5t30qj3"]
 
 [ext_resource type="Script" uid="uid://dpddvvidwftuf" path="res://02_scenes/02_objects/02_tool/uv_light_v_01_001.gd" id="1_cgf6d"]
 [ext_resource type="Texture2D" uid="uid://x77y8dk1l1hl" path="res://01_assets/01_sprites/00_placeholder/uvLinterna_placeholder_01.png" id="1_dasuv"]
@@ -18,9 +18,6 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p8cuh"]
 size = Vector2(23.850416, 27.728533)
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_p8cuh"]
-radius = 430.6477
-
 [node name="uvLight" type="Area2D"]
 script = ExtResource("1_cgf6d")
 
@@ -36,13 +33,6 @@ shape = SubResource("RectangleShape2D_p8cuh")
 [node name="PointLight2D" type="PointLight2D" parent="."]
 position = Vector2(-111.99999, 111)
 scale = Vector2(0.26954177, 0.25413775)
+enabled = false
+range_item_cull_mask = 3
 texture = ExtResource("3_p8cuh")
-
-[node name="UVlightArea" type="Area2D" parent="PointLight2D"]
-
-[node name="UVlightCollision" type="CollisionShape2D" parent="PointLight2D/UVlightArea"]
-position = Vector2(-222.6, 184.93912)
-shape = SubResource("CircleShape2D_p8cuh")
-
-[connection signal="area_entered" from="PointLight2D/UVlightArea" to="." method="_on_u_vlight_area_area_entered"]
-[connection signal="body_entered" from="PointLight2D/UVlightArea" to="." method="_on_u_vlight_area_body_entered"]

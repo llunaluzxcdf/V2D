@@ -42,7 +42,7 @@ position = Vector2(241, 82)
 position = Vector2(547, 379)
 
 [node name="uvLight" parent="." groups=["UV"] instance=ExtResource("6_j2e2r")]
-position = Vector2(989, 199)
+position = Vector2(812, 170)
 scale = Vector2(1, 0.99999994)
 
 [node name="Meshintance2D" parent="." instance=ExtResource("7_j2e2r")]

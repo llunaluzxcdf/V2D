@@ -13,6 +13,9 @@ func _input_event(_viewport: Viewport, event: InputEvent, _shape_idx: int) -> vo
 		if event.pressed:
 			arrastrando = true
 			offset_raton = global_position - get_global_mouse_position()
+			if arrastrando == true:
+				print ("enciendete")
+				$PointLight2D.enabled = true
 
 func _input(event: InputEvent) -> void:
 
@@ -20,6 +23,9 @@ func _input(event: InputEvent) -> void:
 		if not event.pressed and arrastrando:
 			arrastrando = false
 			comprobar_area()
+			if arrastrando == false:
+				print ("enciendete")
+				$PointLight2D.enabled = false
 			
 
 func _process(_delta: float) -> void:
