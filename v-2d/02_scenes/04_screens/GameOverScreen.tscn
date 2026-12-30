@@ -1,0 +1,54 @@
+[gd_scene load_steps=2 format=3 uid="uid://bg6b58olhwsm"]
+
+[ext_resource type="Script" uid="uid://3mhlfjr5vigc" path="res://02_scenes/04_screens/GameOverScreen.gd" id="1_c4xuy"]
+
+[node name="AfterLevelScreen" type="Node2D"]
+script = ExtResource("1_c4xuy")
+
+[node name="Background" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(24.95, 16.09)
+offset_left = -12.475
+offset_top = -8.045
+offset_right = 1288.0
+offset_bottom = 739.0
+scale = Vector2(1.5199997, 1.5199997)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0, 0, 0, 1)
+
+[node name="GameOverText" type="Label" parent="."]
+offset_left = 770.0
+offset_top = 349.0
+offset_right = 862.0
+offset_bottom = 372.0
+scale = Vector2(4.1, 4.1)
+size_flags_horizontal = 3
+text = "GAME OVER"
+
+[node name="SecondaryText" type="Label" parent="."]
+offset_left = 626.0
+offset_top = 466.0
+offset_right = 978.0
+offset_bottom = 489.0
+scale = Vector2(2.0008886, 2.303836)
+size_flags_horizontal = 3
+text = "Alcanzaste el maximo de sospecha permitido."
+
+[node name="MainMenuButton" type="Button" parent="."]
+offset_left = 720.0
+offset_top = 618.0
+offset_right = 816.0
+offset_bottom = 649.0
+scale = Vector2(2.4967904, 2.1047225)
+text = "Main menu"
+
+[node name="ResetDayButton" type="Button" parent="."]
+offset_left = 1105.0
+offset_top = 623.0
+offset_right = 1208.0
+offset_bottom = 654.0
+scale = Vector2(2.4967904, 2.1047208)
+text = "Reiniciar día"
+
+[connection signal="pressed" from="MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="ResetDayButton" to="." method="_on_reset_day_button_pressed"]

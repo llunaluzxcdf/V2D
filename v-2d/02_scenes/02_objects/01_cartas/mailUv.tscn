@@ -1,0 +1,51 @@
+[gd_scene load_steps=7 format=3 uid="uid://bwfil40trvntv"]
+
+[ext_resource type="Texture2D" uid="uid://c2gawg57kulym" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_01.png" id="1_fsrss"]
+[ext_resource type="Texture2D" uid="uid://d14sf5i553yx7" path="res://01_assets/01_sprites/00_placeholder/uv_placeholder_02.png" id="2_666xd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_go2kq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_fsrss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_666xd")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_666xd"]
+light_mode = 2
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fsrss"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_666xd")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fsrss"]
+size = Vector2(38.716255, 52.47071)
+
+[node name="Node2D" type="Area2D" groups=["UV"]]
+
+[node name="normalMail" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_go2kq")
+
+[node name="hiddenMail" type="AnimatedSprite2D" parent="."]
+light_mask = 2
+visibility_layer = 2
+material = SubResource("CanvasItemMaterial_666xd")
+sprite_frames = SubResource("SpriteFrames_fsrss")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.9999991, -1.5000015)
+scale = Vector2(9.815, 9.815)
+shape = SubResource("RectangleShape2D_fsrss")

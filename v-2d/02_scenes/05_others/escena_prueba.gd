@@ -3,6 +3,10 @@ extends Node2D
 @onready var TransitionCamera: Camera2D = $TransitionCamera
 @onready var slected_camera: Camera2D = $CamFull
 
+signal CamMid
+signal CamFull
+signal CamSmall
+
 var TransitionTween: Tween
 var TransitionZoomTween: Tween
 var TransitionOffsetTween: Tween
@@ -11,18 +15,22 @@ var TransformSlected_camera
 func _ready() -> void:
 	TransitionCamera.make_current()
 	_change_camera($CamFull)
+	CamFull.emit()
 
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	if Input.is_action_just_released("RatonArriba"):
 		TransformSlected_camera = $TransitionCamera.get_transform()
 		if slected_camera == $CamFull:
 			$CamMid.set_transform(TransformSlected_camera)
 			_change_camera($CamMid)
+			CamMid.emit()
+			
 			
 		else:
 			$CamSmall.set_transform(TransformSlected_camera)
 			_change_camera($CamSmall)
+			CamSmall.emit()
 			
 			
 	if Input.is_action_just_released("RatonAbajo"):
@@ -30,9 +38,12 @@ func _physics_process(delta: float) -> void:
 		if slected_camera == $CamSmall:
 			$CamMid.set_transform(TransformSlected_camera)
 			_change_camera($CamMid)
+			CamMid.emit()
+			
 		else:
-			$CamFull.set_transform(TransformSlected_camera)
 			_change_camera($CamFull)
+			CamFull.emit()
+
 
 func _change_camera (desired_camera: Camera2D) -> void:
 	if TransitionTween:

@@ -1,0 +1,54 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyicjdf2qyw4k"]
+
+[ext_resource type="Script" uid="uid://mdn33j7ve6fu" path="res://02_scenes/04_screens/after_level_screen.gd" id="1_ech2w"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_ech2w")
+
+[node name="Background" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(24.95, 16.09)
+offset_left = -12.475
+offset_top = -8.045
+offset_right = 1288.0
+offset_bottom = 739.0
+scale = Vector2(1.5776786, 1.5841516)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+color = Color(0, 0, 0, 1)
+
+[node name="DayText" type="Label" parent="."]
+offset_left = 743.0
+offset_top = 389.0
+offset_right = 879.0
+offset_bottom = 412.0
+scale = Vector2(4.1, 4.1)
+size_flags_horizontal = 3
+text = "Dia X completado"
+
+[node name="SecondaryText" type="Label" parent="."]
+offset_left = 662.0
+offset_top = 506.0
+offset_right = 1014.0
+offset_bottom = 529.0
+scale = Vector2(2.0008886, 2.303836)
+size_flags_horizontal = 3
+text = "Sigue así, bien hecho!"
+
+[node name="MainMenuButton" type="Button" parent="."]
+offset_left = 1215.0
+offset_top = 677.0
+offset_right = 1311.0
+offset_bottom = 708.0
+scale = Vector2(2.5199952, 2.8)
+text = "Continuar"
+
+[node name="ResetDayButton" type="Button" parent="."]
+offset_left = 629.0
+offset_top = 666.0
+offset_right = 732.0
+offset_bottom = 697.0
+scale = Vector2(2.8237948, 3.1452088)
+text = "Reiniciar día"
+
+[connection signal="pressed" from="MainMenuButton" to="." method="_on_main_menu_button_pressed"]
+[connection signal="pressed" from="ResetDayButton" to="." method="_on_reset_day_button_pressed"]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bas6rqkeiscqf"
-path="res://.godot/imported/XXX_xx_placeholder_v01.png-19cbd926d6bf77b774dda11893f35425.ctex"
+uid="uid://cs4lw0kbsw68s"
+path="res://.godot/imported/caesarWheel_buttonRight_hovered_v01_001.png-868f955c0fb0eb74136602a423370bac.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://02_scenes/03_levels/XXX_xx_placeholder_v01.png"
-dest_files=["res://.godot/imported/XXX_xx_placeholder_v01.png-19cbd926d6bf77b774dda11893f35425.ctex"]
+source_file="res://01_assets/01_sprites/00_placeholder/caesarWheel_buttonRight_hovered_v01_001.png"
+dest_files=["res://.godot/imported/caesarWheel_buttonRight_hovered_v01_001.png-868f955c0fb0eb74136602a423370bac.ctex"]
 
 [params]
 
