@@ -1,18 +1,19 @@
-[gd_scene load_steps=4 format=3 uid="uid://caefptj67fjr0"]
+[gd_scene load_steps=4 format=3 uid="uid://co2urnqq7iva6"]
 
 [ext_resource type="Script" uid="uid://5i7oxcvdhc8d" path="res://02_scenes/02_objects/01_cartas/carta_prueba_shuo.gd" id="1_680b5"]
-[ext_resource type="Texture2D" uid="uid://cpn0o27rh6rj7" path="res://01_assets/01_sprites/SobrePrueba.png" id="2_0tbr7"]
+[ext_resource type="Texture2D" uid="uid://cpn0o27rh6rj7" path="res://01_assets/01_sprites/00_placeholder/SobrePrueba.png" id="2_0tbr7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upllf"]
-size = Vector2(200, 129)
+size = Vector2(211, 148)
 
-[node name="cartaPruebaShuo" type="Area2D"]
+[node name="carta_prueba_shuo" type="Area2D"]
 script = ExtResource("1_680b5")
 
 [node name="image" type="Sprite2D" parent="."]
-scale = Vector2(0.3, 0.3)
+position = Vector2(-4.7683716e-07, 1.1920929e-07)
+scale = Vector2(0.3175, 0.3175)
 texture = ExtResource("2_0tbr7")
 
 [node name="area" type="CollisionShape2D" parent="."]
-position = Vector2(0, 1.5)
+position = Vector2(2.5, 7)
 shape = SubResource("RectangleShape2D_upllf")

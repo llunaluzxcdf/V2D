@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://bc5ftjk2wit04"]
+
+[ext_resource type="Script" uid="uid://bjssbtpsgoqpy" path="res://02_scenes/04_screens/ui_cajon.gd" id="1_rj5ua"]
+
+[node name="ui_cajon" type="CanvasLayer"]
+script = ExtResource("1_rj5ua")
+
+[node name="panel" type="PanelContainer" parent="."]
+layout_direction = 2
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -640.0
+offset_top = -360.5
+offset_right = 640.0
+offset_bottom = 360.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="items" type="GridContainer" parent="panel"]
+layout_mode = 2
+columns = 3
+
+[node name="close" type="Button" parent="panel"]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+text = "X"

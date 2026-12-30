@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://boi2ngfe4a0jh"]
+
+[ext_resource type="Script" uid="uid://dtpto22i4oltd" path="res://02_scenes/05_others/suspicion_bar.gd" id="1_833gc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mapbg"]
+bg_color = Color(0.89059, 0.89059, 0.8905901, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.1727584, 0.70855695, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_833gc"]
+bg_color = Color(1, 0.3474433, 0.23561525, 1)
+
+[node name="ProgressBar" type="ProgressBar"]
+offset_right = 179.0
+offset_bottom = 27.0
+theme_override_styles/background = SubResource("StyleBoxFlat_mapbg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_833gc")
+show_percentage = false
+script = ExtResource("1_833gc")

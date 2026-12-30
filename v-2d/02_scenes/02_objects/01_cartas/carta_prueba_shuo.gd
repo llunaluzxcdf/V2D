@@ -39,6 +39,10 @@ func comprobar_area() -> void:
 			queue_free() # Elimina el elemento de la escena
 			break
 			
+		if area.is_in_group("cajon") and area.has_method("guardar_item"):
+			area.guardar_item(self)
+			return
+			
 func carta_fuera() -> void:
 	emit_signal("adios")
 	queue_free()

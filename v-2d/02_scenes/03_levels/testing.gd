@@ -15,7 +15,7 @@ func spawnear_nuevo_objeto() -> void:
 	nuevo_objeto.adios.connect(_on_objeto_destruido)
 	
 	add_child(nuevo_objeto)
-	nuevo_objeto.global_position = Vector2(500, 300) 
+	nuevo_objeto.global_position = $receiver.global_position
 
 func _on_objeto_destruido() -> void:
 	spawnear_nuevo_objeto()
