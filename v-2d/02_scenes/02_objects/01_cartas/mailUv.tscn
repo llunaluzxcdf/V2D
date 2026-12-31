@@ -32,20 +32,20 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fsrss"]
+size = Vector2(38.716255, 52.47071)
 
 [node name="Node2D" type="Area2D" groups=["UV"]]
 
 [node name="normalMail" type="AnimatedSprite2D" parent="."]
-scale = Vector2(0.195, 0.195)
 sprite_frames = SubResource("SpriteFrames_go2kq")
 
 [node name="hiddenMail" type="AnimatedSprite2D" parent="."]
 light_mask = 2
 visibility_layer = 2
 material = SubResource("CanvasItemMaterial_666xd")
-scale = Vector2(0.195, 0.195)
 sprite_frames = SubResource("SpriteFrames_fsrss")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.9999991, -1.5000015)
 scale = Vector2(9.815, 9.815)
 shape = SubResource("RectangleShape2D_fsrss")

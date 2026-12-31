@@ -1,6 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://b2lx2v4svai4u"]
+[gd_scene load_steps=4 format=3 uid="uid://b2lx2v4svai4u"]
 
 [ext_resource type="Texture2D" uid="uid://6sokytxkliet" path="res://01_assets/01_sprites/00_placeholder/image (2).png" id="1_bbq4n"]
+[ext_resource type="PackedScene" uid="uid://bwfil40trvntv" path="res://02_scenes/02_objects/01_cartas/mailUv.tscn" id="2_pm74b"]
+[ext_resource type="PackedScene" uid="uid://bkb6dy5t30qj3" path="res://02_scenes/02_objects/02_tool/uvLight_v01_001.tscn" id="3_vro3i"]
 
 [node name="Node2D" type="Node2D"]
 
@@ -8,3 +10,9 @@
 position = Vector2(640.00006, 360)
 scale = Vector2(0.94814825, 0.9448818)
 texture = ExtResource("1_bbq4n")
+
+[node name="Node2D" parent="." instance=ExtResource("2_pm74b")]
+position = Vector2(495, 419)
+
+[node name="uvLight" parent="." instance=ExtResource("3_vro3i")]
+position = Vector2(812, 245)
